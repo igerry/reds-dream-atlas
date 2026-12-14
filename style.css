@@ -102,3 +102,21 @@ footer{gap:24px;flex-wrap:wrap}.links{gap:21px}.frame{aspect-ratio:1/1.13}
 }
 
 .works button:nth-child(2) .frame img{object-position:50% 40%}
+
+html:lang(ja) h1{font-size:clamp(54px,5.9vw,110px)}
+:lang(de) .info h2,:lang(fr) .info h2,:lang(es) .info h2{font-size:clamp(36px,4.1vw,66px);hyphens:auto}
+:lang(ko) .lead{word-break:keep-all}
+@media(max-width:760px){
+  html:lang(ja) h1{font-size:10vw}
+  :is(:lang(fr),:lang(es),:lang(de)) h1{font-size:clamp(34px,8.7vw,54px)}
+  .info a, .info h2{overflow-wrap:anywhere}
+  .action{max-width:100%}
+  .controls .caption{max-width:48vw}
+  .info{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:375px){
+  :is(:lang(ja),:lang(ko),:lang(de),:lang(fr),:lang(es)) .lead{font-size:15px}
+  :is(:lang(de),:lang(fr),:lang(es)) .action{gap:12px}
+  header nav{gap:13px;font-size:12px}
+  .listen{white-space:nowrap}
+}
