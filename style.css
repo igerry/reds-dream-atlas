@@ -120,3 +120,22 @@ html:lang(ja) h1{font-size:clamp(54px,5.9vw,110px)}
   header nav{gap:13px;font-size:12px}
   .listen{white-space:nowrap}
 }
+
+/* Keep the iPhone link and the two previews together on narrow screens. */
+.action .previews,.action .explore{display:flex;align-items:center}
+.action .previews{gap:24px}
+.action .explore{min-height:48px;gap:8px;font-size:14px}
+.action .explore svg{color:var(--gold);transform:rotate(90deg);width:17px}
+@media(max-width:1180px){
+  .intro .action{flex-direction:column;align-items:flex-start;gap:7px;margin-top:28px}
+}
+@media(max-width:760px){
+  .intro .action{align-items:center;gap:4px;margin-top:17px}
+  .action .explore{font-size:13px}
+  .action .previews{gap:20px}
+  .hero .intro{padding-bottom:84px}
+}
+@media(max-width:365px){
+  .action .previews{gap:14px}
+  .action .explore{font-size:12px;gap:5px}
+}

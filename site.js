@@ -3,6 +3,7 @@ const $=s=>document.querySelector(s);
 const locales=/*BEGIN*/{
   "en": {
     "code": "en",
+    "appStore": "Download on the App Store",
     "badge": "EN",
     "title": "Red’s Dream Atlas",
     "gallery": "Gallery",
@@ -74,6 +75,7 @@ const locales=/*BEGIN*/{
   },
   "zh-Hans": {
     "code": "zh-Hans",
+    "appStore": "在 App Store 下载",
     "badge": "简",
     "title": "红的梦隙",
     "gallery": "馆藏",
@@ -145,6 +147,7 @@ const locales=/*BEGIN*/{
   },
   "zh-Hant": {
     "code": "zh-Hant",
+    "appStore": "從 App Store 下載",
     "badge": "繁",
     "title": "紅的夢隙",
     "gallery": "館藏",
@@ -216,6 +219,7 @@ const locales=/*BEGIN*/{
   },
   "ja": {
     "code": "ja",
+    "appStore": "App Store でダウンロード",
     "badge": "日",
     "title": "紅の夢あわい",
     "gallery": "作品",
@@ -287,6 +291,7 @@ const locales=/*BEGIN*/{
   },
   "ko": {
     "code": "ko",
+    "appStore": "App Store에서 다운로드",
     "badge": "한",
     "title": "홍의 꿈결",
     "gallery": "작품",
@@ -358,6 +363,7 @@ const locales=/*BEGIN*/{
   },
   "de": {
     "code": "de",
+    "appStore": "Im App Store laden",
     "badge": "DE",
     "title": "Reds Traumatlas",
     "gallery": "Werke",
@@ -429,6 +435,7 @@ const locales=/*BEGIN*/{
   },
   "fr": {
     "code": "fr",
+    "appStore": "Télécharger dans l’App Store",
     "badge": "FR",
     "title": "L’Atlas de Red",
     "gallery": "Œuvres",
@@ -500,6 +507,7 @@ const locales=/*BEGIN*/{
   },
   "es": {
     "code": "es",
+    "appStore": "Descargar en el App Store",
     "badge": "ES",
     "title": "Los sueños de Red",
     "gallery": "Obras",
